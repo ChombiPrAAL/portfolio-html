@@ -20,7 +20,7 @@ body {
   color: aqua;
 }
 .Titre_h2{
-  color: brown;
+  color: darkred;
 }
 
 .titrePage{
@@ -30,9 +30,14 @@ body {
 .lienProgC{
   color:powderblue;
 }
+
 /*Id*/
 #Pseudo{
   color:chartreuse;
+}
+
+#deads{
+  color:red;
 }
 
 #steam {
